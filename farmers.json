@@ -1,0 +1,16 @@
+[
+  {
+    "id": "E-01",
+    "nom": "Ferme Boniéré",
+    "commune": "Boniérédougou",
+    "telephone": "+225 07 00 00 00",
+    "whatsapp": "+2250700000000"
+  },
+  {
+    "id": "E-02",
+    "nom": "AEP‑WEPLIN Coop",
+    "commune": "Yamoussoukro",
+    "telephone": "+225 05 11 22 33",
+    "whatsapp": "+22505112233"
+  }
+]

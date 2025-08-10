@@ -1,0 +1,35 @@
+[
+  {
+    "id": "P-001",
+    "race": "Large White",
+    "poids": 95,
+    "sexe": "Mâle",
+    "prix": 120000,
+    "eleveurId": "E-01",
+    "eleveurNom": "Ferme Boniéré",
+    "localisation": "Boniérédougou (CI)",
+    "image": "https://images.unsplash.com/photo-1516466723877-e4ec1d736c8a?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": "P-002",
+    "race": "Landrace",
+    "poids": 80,
+    "sexe": "Femelle",
+    "prix": 110000,
+    "eleveurId": "E-02",
+    "eleveurNom": "AEP‑WEPLIN Coop",
+    "localisation": "Yamoussoukro (CI)",
+    "image": "https://images.unsplash.com/photo-1557652184-30aa3d0a1583?q=80&w=1200&auto=format&fit=crop"
+  },
+  {
+    "id": "P-003",
+    "race": "Duroc",
+    "poids": 120,
+    "sexe": "Mâle",
+    "prix": 145000,
+    "eleveurId": "E-01",
+    "eleveurNom": "Ferme Boniéré",
+    "localisation": "Boniérédougou (CI)",
+    "image": "https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?q=80&w=1200&auto=format&fit=crop"
+  }
+]
